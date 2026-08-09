@@ -25,7 +25,7 @@ education was disrupted by conflict.
   method (Cash, OMT, Whish Money, Bank Transfer), editable by admins
 - **Contact form** that emails the organization directly
 - **Fully responsive**, custom design system (serif display type, pill
-  buttons, scroll-reveal animation) built to match a reference NGO template
+  buttons, scroll-reveal animation)
 
 ## Tech stack
 
@@ -68,46 +68,48 @@ setup, and login requirements) are in [`DEPLOYMENT.md`](DEPLOYMENT.md).
 
 ## Screenshots
 
-   ### Homepage
-   ![Homepage](screenshots/home-page.png)
+🎥 **Demo video:** [Watch here](screenshots/tgd-demo.mp4)
 
-   ### About
-   ![About](screenshots/about-page.png)
+### Homepage
+![Homepage](screenshots/home-page.png)
 
-   ### Services
-   ![Services](screenshots/services-page.png)
+### About
+![About](screenshots/about-page.png)
 
-   ### Blog Feed
-   ![Blog Feed](screenshots/blog-feed-page.png)
+### Services
+![Services](screenshots/services-page.png)
 
-   ### Admin Dashboard
-   ![Admin Dashboard](screenshots/admin-page.png)
+### Blog Feed
+![Blog Feed](screenshots/blog-feed-page.png)
 
-   ### Mobile View
-   ![Mobile View](screenshots/phone-view.png)
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-page.png)
 
-   <details>
-  <summary>More screenshots</summary>
-  
-  ### Contact
-  ![Contact](screenshots/contact-page.png)
-  
-  ### Donate
-  ![Donate](screenshots/donate-page.png)
-  
-  ### Login
-  ![Login](screenshots/login-page.png)
-  
-  ### Volunteer Sign-up
-  ![Volunteer](screenshots/volunteer-page.png)
-  
-  ### Profile
-  ![Profile](screenshots/profile-page.png)
-  
-  ### Visiting Another Profile
-  ![Visit Profile](screenshots/visit-profile-page.png)
-  
-  </details>
+### Mobile View
+![Mobile View](screenshots/phone-view.png)
+
+<details>
+<summary>More screenshots</summary>
+
+### Contact
+![Contact](screenshots/contact-page.png)
+
+### Donate
+![Donate](screenshots/donate-page.png)
+
+### Login
+![Login](screenshots/login-page.png)
+
+### Volunteer Sign-up
+![Volunteer](screenshots/volunteer-page.png)
+
+### Profile
+![Profile](screenshots/profile-page.png)
+
+### Visiting Another Profile
+![Visit Profile](screenshots/visit-profile-page.png)
+
+</details>
 
 ## License
 
