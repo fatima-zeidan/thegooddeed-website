@@ -7,8 +7,6 @@ education was disrupted by conflict.
 
 🔗 **Live site:** [thegooddeed.rf.gd](https://thegooddeed.rf.gd)
 
-🎥 **Demo video:** [Watch here](screenshots/tgd-demo.mp4)
-
 ## Features
 
 - **Volunteer management** — sign-up forms for humanitarian aid, environmental,
