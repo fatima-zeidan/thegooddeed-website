@@ -66,7 +66,25 @@ setup, and login requirements) are in [`DEPLOYMENT.md`](DEPLOYMENT.md).
 
 ## Screenshots
 
-_(screenshots to be added)_
+## Screenshots
+
+   ### Homepage
+   ![Homepage](screenshots/home-page.png)
+
+   ### About
+   ![About](screenshots/about-page.png)
+
+   ### Services
+   ![Services](screenshots/services-page.png)
+
+   ### Blog Feed
+   ![Blog Feed](screenshots/blog-feed-page.png)
+
+   ### Admin Dashboard
+   ![Admin Dashboard](screenshots/admin-page.png)
+
+   ### Mobile View
+   ![Mobile View](screenshots/phone-view.png)
 
 ## License
 
