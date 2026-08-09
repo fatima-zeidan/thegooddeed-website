@@ -7,6 +7,8 @@ education was disrupted by conflict.
 
 🔗 **Live site:** [thegooddeed.rf.gd](https://thegooddeed.rf.gd)
 
+🎥 **Demo video:** [Watch here](screenshots/tgd-demo.mp4)
+
 ## Features
 
 - **Volunteer management** — sign-up forms for humanitarian aid, environmental,
@@ -66,8 +68,6 @@ setup, and login requirements) are in [`DEPLOYMENT.md`](DEPLOYMENT.md).
 
 ## Screenshots
 
-## Screenshots
-
    ### Homepage
    ![Homepage](screenshots/home-page.png)
 
@@ -85,6 +85,29 @@ setup, and login requirements) are in [`DEPLOYMENT.md`](DEPLOYMENT.md).
 
    ### Mobile View
    ![Mobile View](screenshots/phone-view.png)
+
+   <details>
+  <summary>More screenshots</summary>
+  
+  ### Contact
+  ![Contact](screenshots/contact-page.png)
+  
+  ### Donate
+  ![Donate](screenshots/donate-page.png)
+  
+  ### Login
+  ![Login](screenshots/login-page.png)
+  
+  ### Volunteer Sign-up
+  ![Volunteer](screenshots/volunteer-page.png)
+  
+  ### Profile
+  ![Profile](screenshots/profile-page.png)
+  
+  ### Visiting Another Profile
+  ![Visit Profile](screenshots/visit-profile-page.png)
+  
+  </details>
 
 ## License
 
