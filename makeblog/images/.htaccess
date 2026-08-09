@@ -1,0 +1,5 @@
+# Defense in depth: this folder should only ever contain images.
+# Even if a bad file somehow got in, this prevents it from ever being executed.
+<FilesMatch "\.(php|php\d|phtml|pl|py|cgi|sh|asp|aspx)$">
+    Require all denied
+</FilesMatch>

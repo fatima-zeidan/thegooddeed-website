@@ -1,0 +1,21 @@
+# Real credentials
+inc/config.php
+
+# Stock photography — license terms unclear for public redistribution
+img/*
+!img/.gitkeep
+
+# User-uploaded content at runtime
+avatars/*
+!avatars/.gitkeep
+!avatars/.htaccess
+makeblog/images/*
+!makeblog/images/.gitkeep
+!makeblog/images/.htaccess
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
